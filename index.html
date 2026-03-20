@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>遊跡 Wanderlust｜探索世界</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">遊跡 <span>Wanderlust</span></a>
+        <nav aria-label="主要導覽">
+          <ul>
+            <li><a href="index.html" aria-current="page">首頁</a></li>
+            <li><a href="japan.html">日本</a></li>
+            <li><a href="iceland.html">冰島</a></li>
+            <li><a href="peru.html">秘魯</a></li>
+            <li><a href="norway.html">挪威</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="首頁主視覺">
+        <img
+          src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1600&q=80"
+          alt="公路穿越荒漠與遠山，象徵踏上旅程"
+          width="1600"
+          height="900"
+        />
+        <div class="hero-content">
+          <h1>把地圖折進口袋，出發吧</h1>
+          <p>
+            從霓虹都市到極地荒原，這裡收錄四個風格截然不同的目的地：影像、影片與文字，陪你規劃下一趟旅行。
+          </p>
+        </div>
+      </section>
+
+      <p class="lead">
+        遊跡是一個純 HTML 展示的旅遊靈感站。點選下方卡片深入各國頁面，可看到高解析照片與內嵌影片（來自
+        YouTube，需網路連線播放）。
+      </p>
+
+      <section class="video-block" aria-labelledby="featured-video">
+        <h3 id="featured-video">精選影片｜美洲曠野縮時</h3>
+        <div class="video-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/9d8wWcJLnFI"
+            title="National Geographic：美洲壯麗地景縮時"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <p class="video-note">
+          影片：Dazzling Time-Lapse Reveals America&rsquo;s Great Spaces｜National Geographic（YouTube）
+        </p>
+      </section>
+
+      <h2>目的地總覽</h2>
+      <div class="grid-cards">
+        <article class="card">
+          <a href="japan.html">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80"
+                alt="東京澀谷十字路口夜景"
+                width="800"
+                height="600"
+              />
+            </div>
+            <div class="card-body">
+              <h3>日本</h3>
+              <p>神社、美食與都市霓虹，傳統與現代並存。</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="iceland.html">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1504893524553-b855bce32c67?w=800&q=80"
+                alt="冰島瀑布與綠色苔原"
+                width="800"
+                height="600"
+              />
+            </div>
+            <div class="card-body">
+              <h3>冰島</h3>
+              <p>火山、冰川與極光，大自然劇場全天候上演。</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="peru.html">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1764380249899-6bf470f67114?w=800&q=80"
+                alt="馬丘比丘印加古城與山景"
+                width="800"
+                height="600"
+              />
+            </div>
+            <div class="card-body">
+              <h3>秘魯</h3>
+              <p>安地斯高原、印加古道與世界遺產的震撼。</p>
+            </div>
+          </a>
+        </article>
+        <article class="card">
+          <a href="norway.html">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&q=80"
+                alt="挪威峽灣與村莊"
+                width="800"
+                height="600"
+              />
+            </div>
+            <div class="card-body">
+              <h3>挪威</h3>
+              <p>深邃峽灣、午夜陽光與北歐的寧靜節奏。</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </main>
+  </body>
+</html>
